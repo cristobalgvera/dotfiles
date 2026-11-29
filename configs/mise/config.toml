@@ -3,12 +3,12 @@ neovim = "0.12.6"
 node = "26.13.1"
 go = "1.27.4"
 java = "25.0.1"
-uv = "0.13.9"
-usage = "7.4.0"
+uv = "0.13.10"
+usage = "7.4.1"
 bun = "1.4.5"
-opencode = { version = "2.3.2", allow_builds = ["@opencode/cli"] }
+opencode = { version = "2.4.2", allow_builds = ["@opencode/cli"] }
 terraform = "1.17.2"
-github-cli = "2.105.0"
+github-cli = "2.106.0"
 
 [settings]
 experimental = true
