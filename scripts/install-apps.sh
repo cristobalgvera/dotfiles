@@ -18,6 +18,12 @@ function install_curl_apps {
     echo "Installing Oh my Zsh!..."
     /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/ohmyzsh/ohmyzsh/master/tools/install.sh)" "" --unattended
   fi
+
+  # mise-en-place
+  if ! [ -x "$(command -v mise)" ]; then
+    echo "Installing mise-en-place..."
+    /bin/bash - c "$(curl https://mise.run | sh)"
+  fi
 }
 
 function install_git_apps {
@@ -104,7 +110,6 @@ function install_brew_apps {
     tmux
     fd
     wakatime-cli
-    mise
     docker
     docker-compose
     docker-buildx

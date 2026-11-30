@@ -14,3 +14,4 @@ github-cli = "2.106.0"
 experimental = true
 python.uv_venv_auto = true
 idiomatic_version_file_enable_tools = []
+self_update.auto=true
