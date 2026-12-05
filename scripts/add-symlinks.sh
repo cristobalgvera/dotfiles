@@ -147,8 +147,6 @@ add_symlinks() {
 
   echo "Linking mise config"
   link_file "$CONFIGS_PATH"/mise ~/.config
-  link_file "$CONFIGS_PATH"/mise/.default-npm-packages ~/.default-npm-packages
-  link_file "$CONFIGS_PATH"/mise/.default-python-packages ~/.default-python-packages
 
   echo "Linking Tuxedo config"
   link_file "$CONFIGS_PATH"/tuxedo ~/.config

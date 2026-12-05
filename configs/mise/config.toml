@@ -9,6 +9,12 @@ bun = "1.4.5"
 opencode = { version = "2.4.5", allow_builds = ["@opencode/cli"] }
 terraform = "1.17.3"
 github-cli = "2.106.1"
+"npm:@angular/cli" = "latest"
+"npm:@nestjs/cli" = "latest"
+"npm:neovim" = "latest"
+"npm:npm-check-updates" = "latest"
+"npm:corepack" = "latest"
+"npm:@colbymchenry/codegraph" = "latest"
 
 [settings]
 experimental = true
