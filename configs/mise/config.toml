@@ -1,14 +1,14 @@
 [tools]
-neovim = "0.12.6"
-node = "26.13.1"
+neovim = "0.12.7"
+node = "26.14.0"
 go = "1.27.4"
 java = "25.0.1"
-uv = "0.13.10"
-usage = "7.4.1"
+uv = "0.13.13"
+usage = "7.5.0"
 bun = "1.4.5"
-opencode = { version = "2.4.2", allow_builds = ["@opencode/cli"] }
-terraform = "1.17.2"
-github-cli = "2.106.0"
+opencode = { version = "2.4.5", allow_builds = ["@opencode/cli"] }
+terraform = "1.17.3"
+github-cli = "2.106.1"
 
 [settings]
 experimental = true
