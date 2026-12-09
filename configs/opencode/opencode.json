@@ -3,7 +3,7 @@
   "agent": {
     "gentle-ai-explore": {
       "description": "Read-only exploration and mapping for generic ODD work.",
-      "hidden": true,
+      "hidden": false,
       "mode": "subagent",
       "permission": {
         "bash": "deny",
@@ -15,7 +15,7 @@
     },
     "gentle-ai-verify": {
       "description": "Read-only technical verification for generic ODD work.",
-      "hidden": true,
+      "hidden": false,
       "mode": "subagent",
       "permission": {
         "edit": "deny",
@@ -26,7 +26,7 @@
     },
     "gentle-ai-worker": {
       "description": "Scoped package-owned implementation writer for bounded ODD work. Edits code, runs focused tests, and returns review-ready evidence without committing.",
-      "hidden": true,
+      "hidden": false,
       "mode": "subagent",
       "permission": {
         "task": "deny"
