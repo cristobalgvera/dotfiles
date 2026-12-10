@@ -185,7 +185,7 @@
       "type": "local"
     }
   },
-  "model": "opencode/big-pickle",
+  "model": "openrouter/free",
   "plugin": [
     "opencode-wakatime"
   ],
