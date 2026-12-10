@@ -113,6 +113,7 @@ function install_brew_apps {
     docker
     docker-compose
     docker-buildx
+    docker-credential-helper
     colima
     tuxedo
   )
